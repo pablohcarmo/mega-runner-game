@@ -6,6 +6,10 @@ Projeto educacional de jogo de corrida e obstáculos em **2D**, desenvolvido dur
 
 O personagem corre enquanto o jogador salta ou desliza para evitar obstáculos. O projeto inclui animações, efeitos sonoros, pontuação, recorde salvo localmente e telas de abertura, menu, partida e fim de jogo.
 
+| Menu inicial | Partida | Pontuação e recorde |
+| :---: | :---: | :---: |
+| <img src="docs/images/menu.png" alt="Menu inicial de Mega Runner com o botão Start" width="240"> | <img src="docs/images/gameplay.png" alt="Mega Man saltando sobre um obstáculo durante a partida" width="240"> | <img src="docs/images/score.png" alt="Tela de fim de jogo com pontuação, recorde e opções para jogar novamente" width="240"> |
+
 | Plataforma | Ação | Controle |
 | --- | --- | --- |
 | Editor da Unity | Saltar | Clique esquerdo do mouse |
