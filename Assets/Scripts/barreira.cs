@@ -18,7 +18,7 @@ public class barreira : MonoBehaviour {
 	}
 
 	void Update () {
-		barreiraRB.velocity = new Vector2 (Speed, 0);
+		barreiraRB.linearVelocity = new Vector2 (Speed, 0);
 
 		float xBarreira = posBarreira.position.x;
 
